@@ -1,0 +1,143 @@
+{
+	"bills": [
+		{
+			"bsonType": "objectId",
+			"description": "账单ID",
+			"name": "_id"
+		},
+		{
+			"bsonType": "string",
+			"description": "房源ID",
+			"name": "houseId"
+		},
+		{
+			"bsonType": "string",
+			"description": "租客ID",
+			"name": "tenantId"
+		},
+		{
+			"bsonType": "string",
+			"description": "房东openid",
+			"name": "landlordId"
+		},
+		{
+			"bsonType": "double",
+			"description": "金额",
+			"name": "amount"
+		},
+		{
+			"bsonType": "string",
+			"description": "账单月份",
+			"name": "month"
+		},
+		{
+			"bsonType": "string",
+			"description": "状态：unpaid/paid",
+			"name": "status"
+		},
+		{
+			"bsonType": "timestamp",
+			"description": "支付时间",
+			"name": "paidTime"
+		},
+		{
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"name": "createTime"
+		}
+	],
+	"houses": [
+		{
+			"bsonType": "objectId",
+			"description": "房源ID",
+			"name": "_id"
+		},
+		{
+			"bsonType": "string",
+			"description": "房东openid",
+			"name": "ownerId"
+		},
+		{
+			"bsonType": "string",
+			"description": "房源名称",
+			"name": "name"
+		},
+		{
+			"bsonType": "string",
+			"description": "房源地址",
+			"name": "address"
+		},
+		{
+			"bsonType": "double",
+			"description": "月租金",
+			"name": "rent"
+		},
+		{
+			"bsonType": "int",
+			"description": "收租日（1-28）",
+			"name": "rentDay"
+		},
+		{
+			"bsonType": "string",
+			"description": "状态：active/inactive",
+			"name": "status"
+		},
+		{
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"name": "createTime"
+		}
+	],
+	"tenants": [
+		{
+			"bsonType": "objectId",
+			"description": "租客ID",
+			"name": "_id"
+		},
+		{
+			"bsonType": "string",
+			"description": "房源ID",
+			"name": "houseId"
+		},
+		{
+			"bsonType": "string",
+			"description": "房东openid",
+			"name": "landlordId"
+		},
+		{
+			"bsonType": "string",
+			"description": "租客姓名",
+			"name": "name"
+		},
+		{
+			"bsonType": "string",
+			"description": "手机号",
+			"name": "phone"
+		},
+		{
+			"bsonType": "string",
+			"description": "租客openid",
+			"name": "openid"
+		},
+		{
+			"bsonType": "string",
+			"description": "状态：active/expired",
+			"name": "status"
+		},
+		{
+			"bsonType": "string",
+			"description": "租约开始日期",
+			"name": "startDate"
+		},
+		{
+			"bsonType": "string",
+			"description": "租约结束日期",
+			"name": "endDate"
+		},
+		{
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"name": "createTime"
+		}
+	]
+}

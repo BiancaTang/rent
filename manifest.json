@@ -1,0 +1,42 @@
+{
+	"name": "收房租",
+	"appid": "",
+	"description": "房东收租好帮手",
+	"versionName": "1.0.0",
+	"versionCode": "100",
+	"transformPx": false,
+	"app-plus": {
+		"usingComponents": true,
+		"splashscreen": {
+			"alwaysShowBeforeRender": true,
+			"waiting": true,
+			"autoclose": true,
+			"delay": 0
+		},
+		"modules": {}
+	},
+	"h5": {
+		"router": {
+			"mode": "hash",
+			"base": "/"
+		}
+	},
+	"mp-weixin": {
+		"appid": "",
+		"setting": {
+			"urlCheck": false,
+			"minified": true
+		},
+		"usingComponents": true,
+		"permission": {
+			"scope.userLocation": {
+				"desc": "用于定位房源位置"
+			}
+		},
+		"requiredPrivateInfos": [
+			"getLocation"
+		]
+	},
+	"uniCloud": true,
+	"vueVersion": "3"
+}
