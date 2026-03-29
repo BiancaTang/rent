@@ -1,0 +1,12 @@
+{
+  "cloudfunctionRoot": "cloudfunctions/",
+  "miniprogramRoot": "pages/",
+  "setting": {
+    "urlCheck": false
+  },
+  "appid": "",
+  "projectname": "rent",
+  "compileType": "miniprogram",
+  "libVersion": "2.19.0",
+  "condition": {}
+}
